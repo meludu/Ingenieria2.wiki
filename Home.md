@@ -2,6 +2,8 @@
 
 ## Grupo Nº36
 
+Nombre del grupo: G36
+
 ## Integrantes:
 
 * Ivan Salgado.
